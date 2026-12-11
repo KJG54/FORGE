@@ -1,0 +1,16 @@
+schema_version: "1.0"
+id: research-basic
+version: 0.4.0
+schema_compatibility:
+  - forge-contracts-1
+provided_workflow_ids:
+  - research-basic
+template_paths:
+  - templates/research-evidence-register.md
+  - templates/research-citation-record.md
+explanation_paths: []
+data_resource_paths:
+  - validators/evidence-register-structure.yaml
+  - validators/citation-record-structure.yaml
+declared_capability_ids: []
+integrity_digest: sha256:11ce1ee84c288a210346a9c1ff61567385ee704b6adb3498ed4e77dfd2cf37e5

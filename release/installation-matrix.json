@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "python_implementation": "CPython",
+  "python_versions": [
+    "3.12",
+    "3.13",
+    "3.14"
+  ],
+  "operating_systems": [
+    {
+      "id": "linux",
+      "runner": "ubuntu-latest"
+    },
+    {
+      "id": "macos",
+      "runner": "macos-latest"
+    },
+    {
+      "id": "windows",
+      "runner": "windows-latest"
+    }
+  ],
+  "installation_modes": [
+    "venv",
+    "pipx"
+  ],
+  "artifact": "wheel",
+  "expected_distribution": "forge-governance",
+  "expected_version": "1.0.0",
+  "expected_schema_count": 53,
+  "expected_bundled_packs": [
+    "project-basic",
+    "research-basic",
+    "software-basic"
+  ]
+}

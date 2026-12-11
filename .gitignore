@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.venv/
+.smoke-venv/
+.uv-cache/
+.pip-cache/
+venv/
+build/
+dist/
+.coverage
+htmlcov/
+# FORGE hybrid policy: track governed state, ignore local-only data
+!/forge.yaml
+!/.forge/
+!/.forge/**
+/.forge/local/
+/dist/profile-aware-facilitation/

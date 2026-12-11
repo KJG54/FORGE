@@ -1,0 +1,12 @@
+schema_version: "1.0"
+id: software-basic
+version: 0.6.0
+schema_compatibility:
+  - forge-contracts-1
+provided_workflow_ids:
+  - software-basic
+template_paths: []
+explanation_paths: []
+data_resource_paths: []
+declared_capability_ids: []
+integrity_digest: sha256:7ef57351d571bf78fedbb115466b0f0b351addd4970909ef92e845fbc4aff962
